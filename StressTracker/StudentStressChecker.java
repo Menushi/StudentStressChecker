@@ -10,7 +10,7 @@ public class StudentStressChecker {
         System.out.println("=== Student Stress Level Checker ===");
         System.out.println();
 
-        // Question 1: Sleep
+       
         System.out.println("1. How many hours do you sleep per day?");
         System.out.println("   1) Less than 5 hours");
         System.out.println("   2) 5 - 7 hours");
@@ -24,7 +24,6 @@ public class StudentStressChecker {
 
         System.out.println();
 
-        // Question 2: Workload
         System.out.println("2. How heavy is your study workload?");
         System.out.println("   1) Very heavy");
         System.out.println("   2) Moderate");
@@ -38,7 +37,6 @@ public class StudentStressChecker {
 
         System.out.println();
 
-        // Question 3: Mood
         System.out.println("3. How do you usually feel?");
         System.out.println("   1) Anxious or Sad");
         System.out.println("   2) Sometimes stressed");
@@ -54,7 +52,6 @@ public class StudentStressChecker {
         System.out.println("Your Stress Score: " + score);
         System.out.println();
 
-        // Stress level result
         if (score <= 4) {
             System.out.println("Stress Level: LOW");
             System.out.println("Tip: Keep maintaining a balanced routine 😊");
